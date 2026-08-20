@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description
+    xmlns="http://openoffice.org/extensions/description/2006"
+    xmlns:d="http://openoffice.org/extensions/description/2006"
+    xmlns:xlink="http://www.w3.org/1999/xlink">
+  <identifier value="org.draculatheme.libreoffice"/>
+  <version value="2.0.0"/>
+  <dependencies>
+    <LibreOffice-minimal-version
+        xmlns="http://libreoffice.org/extensions/description/2011"
+        d:name="LibreOffice 25.8"
+        value="25.8"/>
+  </dependencies>
+  <publisher>
+    <name xlink:href="https://draculatheme.com/libreoffice" lang="en">Dracula Theme</name>
+  </publisher>
+  <display-name>
+    <name lang="en">Dracula Theme for LibreOffice</name>
+  </display-name>
+  <extension-description>
+    <src xlink:href="description.txt" lang="en"/>
+  </extension-description>
+</description>
