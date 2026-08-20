@@ -1,1 +1,116 @@
-<item oor:path="/org.openoffice.Office.UI/ColorScheme/ColorSchemes"><node oor:name="Dracula" oor:op="replace"><node oor:name="Links"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node><node oor:name="Spell"><prop oor:name="Color" oor:op="fuse"><value>16733525</value></prop></node><node oor:name="Shadow"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node><node oor:name="CalcGrid"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop></node><node oor:name="CalcText"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop></node><node oor:name="DocColor"><prop oor:name="Color" oor:op="fuse"><value>2632246</value></prop></node><node oor:name="DrawGrid"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node><node oor:name="HTMLSGML"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop></node><node oor:name="CalcValue"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop></node><node oor:name="FontColor"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop></node><node oor:name="SQLNumber"><prop oor:name="Color" oor:op="fuse"><value>12424185</value></prop></node><node oor:name="SQLString"><prop oor:name="Color" oor:op="fuse"><value>15858316</value></prop></node><node oor:name="SmartTags"><prop oor:name="Color" oor:op="fuse"><value>16742854</value></prop></node><node oor:name="BASICError"><prop oor:name="Color" oor:op="fuse"><value>16733525</value></prop></node><node oor:name="SQLComment"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node><node oor:name="SQLKeyword"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop></node><node oor:name="BASICNumber"><prop oor:name="Color" oor:op="fuse"><value>12424185</value></prop></node><node oor:name="BASICString"><prop oor:name="Color" oor:op="fuse"><value>15858316</value></prop></node><node oor:name="CalcFormula"><prop oor:name="Color" oor:op="fuse"><value>5307003</value></prop></node><node oor:name="HTMLComment"><prop oor:name="Color" oor:op="fuse"><value>5307003</value></prop></node><node oor:name="HTMLKeyword"><prop oor:name="Color" oor:op="fuse"><value>16733525</value></prop></node><node oor:name="HTMLUnknown"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop></node><node oor:name="SQLOperator"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop></node><node oor:name="BASICComment"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node><node oor:name="BASICKeyword"><prop oor:name="Color" oor:op="fuse"><value>16758892</value></prop></node><node oor:name="LinksVisited"><prop oor:name="Color" oor:op="fuse"><value>12424185</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node><node oor:name="SQLParameter"><prop oor:name="Color" oor:op="fuse"><value>16758892</value></prop></node><node oor:name="AppBackground"><prop oor:name="Color" oor:op="fuse"><value>1974057</value></prop></node><node oor:name="BASICOperator"><prop oor:name="Color" oor:op="fuse"><value>5307003</value></prop></node><node oor:name="CalcDetective"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop></node><node oor:name="CalcPageBreak"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node><node oor:name="CalcReference"><prop oor:name="Color" oor:op="fuse"><value>16742854</value></prop></node><node oor:name="DocBoundaries"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node><node oor:name="SQLIdentifier"><prop oor:name="Color" oor:op="fuse"><value>5307003</value></prop></node><node oor:name="WriterTextGrid"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop></node><node oor:name="BASICIdentifier"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop></node><node oor:name="TableBoundaries"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node><node oor:name="ObjectBoundaries"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node><node oor:name="WriterPageBreaks"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node><node oor:name="WriterIdxShadings"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node><node oor:name="CalcDetectiveError"><prop oor:name="Color" oor:op="fuse"><value>16733525</value></prop></node><node oor:name="WriterDirectCursor"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node><node oor:name="CalcNotesBackground"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop></node><node oor:name="CalcPageBreakManual"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node><node oor:name="WriterFieldShadings"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node><node oor:name="WriterScriptIndicator"><prop oor:name="Color" oor:op="fuse"><value>5307003</value></prop></node><node oor:name="CalcPageBreakAutomatic"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop></node><node oor:name="WriterHeaderFooterMark"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop></node><node oor:name="CalcProtectedBackground"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop></node><node oor:name="WriterSectionBoundaries"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node></node></item>
+<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-data
+    xmlns:oor="http://openoffice.org/2001/registry"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    oor:name="UI"
+    oor:package="org.openoffice.Office">
+  <node oor:name="ColorScheme">
+    <node oor:name="ColorSchemes">
+      <node oor:name="Dracula" oor:op="fuse">
+        <!-- General document colors -->
+        <node oor:name="DocColor"><prop oor:name="Color" oor:op="fuse"><value>2632246</value></prop></node>
+        <node oor:name="DocBoundaries"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop></node>
+        <node oor:name="AppBackground"><prop oor:name="Color" oor:op="fuse"><value>2171436</value></prop></node>
+        <node oor:name="TableBoundaries"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop></node>
+        <node oor:name="FontColor"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop></node>
+        <node oor:name="Links"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node>
+        <node oor:name="LinksVisited"><prop oor:name="Color" oor:op="fuse"><value>12424185</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node>
+        <node oor:name="Spell"><prop oor:name="Color" oor:op="fuse"><value>16733525</value></prop></node>
+        <node oor:name="Grammar"><prop oor:name="Color" oor:op="fuse"><value>16758892</value></prop></node>
+        <node oor:name="SmartTags"><prop oor:name="Color" oor:op="fuse"><value>16742854</value></prop></node>
+        <node oor:name="Shadow"><prop oor:name="Color" oor:op="fuse"><value>1645089</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node>
+
+        <!-- Writer, HTML source, and Draw/Impress colors -->
+        <node oor:name="WriterTextGrid"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop></node>
+        <node oor:name="WriterFieldShadings"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node>
+        <node oor:name="WriterIdxShadings"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node>
+        <node oor:name="WriterDirectCursor"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node>
+        <node oor:name="WriterSectionBoundaries"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop></node>
+        <node oor:name="WriterHeaderFooterMark"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop></node>
+        <node oor:name="WriterPageBreaks"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node>
+        <node oor:name="WriterNonPrintChars"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node>
+        <node oor:name="HTMLSGML"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop></node>
+        <node oor:name="HTMLComment"><prop oor:name="Color" oor:op="fuse"><value>5307003</value></prop></node>
+        <node oor:name="HTMLKeyword"><prop oor:name="Color" oor:op="fuse"><value>16733525</value></prop></node>
+        <node oor:name="HTMLUnknown"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop></node>
+        <node oor:name="DrawGrid"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node>
+
+        <!-- Calc colors, including keys added after the original 2021 theme -->
+        <node oor:name="CalcGrid"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop></node>
+        <node oor:name="CalcCellFocus"><prop oor:name="Color" oor:op="fuse"><value>12424185</value></prop></node>
+        <node oor:name="CalcPageBreak"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node>
+        <node oor:name="CalcPageBreakManual"><prop oor:name="Color" oor:op="fuse"><value>16742854</value></prop></node>
+        <node oor:name="CalcPageBreakAutomatic"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node>
+        <node oor:name="CalcHiddenColRow"><prop oor:name="Color" oor:op="fuse"><value>16742854</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node>
+        <node oor:name="CalcTextOverflow"><prop oor:name="Color" oor:op="fuse"><value>16733525</value></prop><prop oor:name="IsVisible" oor:op="fuse"><value>true</value></prop></node>
+        <node oor:name="CalcComments"><prop oor:name="Color" oor:op="fuse"><value>16758892</value></prop></node>
+        <node oor:name="CalcDetective"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop></node>
+        <node oor:name="CalcDetectiveError"><prop oor:name="Color" oor:op="fuse"><value>16733525</value></prop></node>
+        <node oor:name="CalcReference"><prop oor:name="Color" oor:op="fuse"><value>16742854</value></prop></node>
+        <node oor:name="CalcNotesBackground"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop></node>
+        <node oor:name="CalcValue"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop></node>
+        <node oor:name="CalcFormula"><prop oor:name="Color" oor:op="fuse"><value>5307003</value></prop></node>
+        <node oor:name="CalcText"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop></node>
+        <node oor:name="CalcProtectedBackground"><prop oor:name="Color" oor:op="fuse"><value>3422022</value></prop></node>
+
+        <!-- Collaborative editing author colors -->
+        <node oor:name="Author1"><prop oor:name="Color" oor:op="fuse"><value>16733525</value></prop></node>
+        <node oor:name="Author2"><prop oor:name="Color" oor:op="fuse"><value>5307003</value></prop></node>
+        <node oor:name="Author3"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop></node>
+        <node oor:name="Author4"><prop oor:name="Color" oor:op="fuse"><value>16758892</value></prop></node>
+        <node oor:name="Author5"><prop oor:name="Color" oor:op="fuse"><value>12424185</value></prop></node>
+        <node oor:name="Author6"><prop oor:name="Color" oor:op="fuse"><value>16742854</value></prop></node>
+        <node oor:name="Author7"><prop oor:name="Color" oor:op="fuse"><value>15858316</value></prop></node>
+        <node oor:name="Author8"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node>
+        <node oor:name="Author9"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop></node>
+
+        <!-- Full LibreOffice UI theme colors supported by current releases -->
+        <node oor:name="WindowColor"><prop oor:name="Color" oor:op="fuse"><value>2632246</value></prop></node>
+        <node oor:name="WindowTextColor"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop></node>
+        <node oor:name="BaseColor"><prop oor:name="Color" oor:op="fuse"><value>2171436</value></prop></node>
+        <node oor:name="ButtonColor"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop></node>
+        <node oor:name="ButtonTextColor"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop></node>
+        <node oor:name="AccentColor"><prop oor:name="Color" oor:op="fuse"><value>12424185</value></prop></node>
+        <node oor:name="DisabledColor"><prop oor:name="Color" oor:op="fuse"><value>3422022</value></prop></node>
+        <node oor:name="DisabledTextColor"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node>
+        <node oor:name="ShadowColor"><prop oor:name="Color" oor:op="fuse"><value>1645089</value></prop></node>
+        <node oor:name="SeparatorColor"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node>
+        <node oor:name="FaceColor"><prop oor:name="Color" oor:op="fuse"><value>2632246</value></prop></node>
+        <node oor:name="ActiveColor"><prop oor:name="Color" oor:op="fuse"><value>12424185</value></prop></node>
+        <node oor:name="ActiveTextColor"><prop oor:name="Color" oor:op="fuse"><value>2632246</value></prop></node>
+        <node oor:name="ActiveBorderColor"><prop oor:name="Color" oor:op="fuse"><value>16742854</value></prop></node>
+        <node oor:name="FieldColor"><prop oor:name="Color" oor:op="fuse"><value>2171436</value></prop></node>
+        <node oor:name="MenuBarColor"><prop oor:name="Color" oor:op="fuse"><value>2632246</value></prop></node>
+        <node oor:name="MenuBarTextColor"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop></node>
+        <node oor:name="MenuBarHighlightColor"><prop oor:name="Color" oor:op="fuse"><value>12424185</value></prop></node>
+        <node oor:name="MenuBarHighlightTextColor"><prop oor:name="Color" oor:op="fuse"><value>2632246</value></prop></node>
+        <node oor:name="MenuColor"><prop oor:name="Color" oor:op="fuse"><value>2632246</value></prop></node>
+        <node oor:name="MenuTextColor"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop></node>
+        <node oor:name="MenuHighlightColor"><prop oor:name="Color" oor:op="fuse"><value>12424185</value></prop></node>
+        <node oor:name="MenuHighlightTextColor"><prop oor:name="Color" oor:op="fuse"><value>2632246</value></prop></node>
+        <node oor:name="MenuBorderColor"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node>
+        <node oor:name="InactiveColor"><prop oor:name="Color" oor:op="fuse"><value>3422022</value></prop></node>
+        <node oor:name="InactiveTextColor"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node>
+        <node oor:name="InactiveBorderColor"><prop oor:name="Color" oor:op="fuse"><value>4474714</value></prop></node>
+
+        <!-- Editors and query designer -->
+        <node oor:name="BASICEditor"><prop oor:name="Color" oor:op="fuse"><value>2632246</value></prop></node>
+        <node oor:name="BASICIdentifier"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop></node>
+        <node oor:name="BASICComment"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node>
+        <node oor:name="BASICNumber"><prop oor:name="Color" oor:op="fuse"><value>12424185</value></prop></node>
+        <node oor:name="BASICString"><prop oor:name="Color" oor:op="fuse"><value>15858316</value></prop></node>
+        <node oor:name="BASICOperator"><prop oor:name="Color" oor:op="fuse"><value>5307003</value></prop></node>
+        <node oor:name="BASICKeyword"><prop oor:name="Color" oor:op="fuse"><value>16758892</value></prop></node>
+        <node oor:name="BASICError"><prop oor:name="Color" oor:op="fuse"><value>16733525</value></prop></node>
+        <node oor:name="SQLIdentifier"><prop oor:name="Color" oor:op="fuse"><value>5307003</value></prop></node>
+        <node oor:name="SQLNumber"><prop oor:name="Color" oor:op="fuse"><value>12424185</value></prop></node>
+        <node oor:name="SQLString"><prop oor:name="Color" oor:op="fuse"><value>15858316</value></prop></node>
+        <node oor:name="SQLOperator"><prop oor:name="Color" oor:op="fuse"><value>16316658</value></prop></node>
+        <node oor:name="SQLKeyword"><prop oor:name="Color" oor:op="fuse"><value>9169405</value></prop></node>
+        <node oor:name="SQLParameter"><prop oor:name="Color" oor:op="fuse"><value>16758892</value></prop></node>
+        <node oor:name="SQLComment"><prop oor:name="Color" oor:op="fuse"><value>6451876</value></prop></node>
+      </node>
+    </node>
+    <prop oor:name="CurrentColorScheme" oor:op="fuse"><value>Dracula</value></prop>
+  </node>
+</oor:component-data>
